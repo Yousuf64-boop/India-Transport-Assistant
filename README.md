@@ -1,10 +1,19 @@
 # India Transport Assistant
 
-[![CI](https://github.com/OWNER/REPO/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/ci.yml)
+[![CI](https://github.com/Yousuf64-boop/India-Transport-Assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/Yousuf64-boop/India-Transport-Assistant/actions/workflows/ci.yml)
 
-A chat assistant for getting around Indian cities. Ask in plain English - "Howrah to Salt Lake Sector V by metro" or "Compare ways to get from Bandra to Churchgate" - and an LLM agent calls routing tools, then summarises the **real results**: duration, distance, metro/local-train/bus legs with stops and departure times, estimated fare in ₹, and live-traffic times for car and two-wheeler.
+Ask for a route in plain English and compare public transport, driving and two-wheelers. The assistant uses routing data for travel times, stops and fares. Transit times follow published schedules.
 
-> Replace `OWNER/REPO` in the badge. Add a screenshot/GIF at `docs/demo.gif` and embed it here.
+[Setup](#getting-started) · [How routing works](#architecture) · [Coverage and limits](#known-limitations)
+
+<details>
+<summary><strong>Try a trip in Kolkata or Mumbai</strong></summary>
+
+Choose **Kolkata** and ask “Howrah to Salt Lake Sector V by metro”. Look for transfer stops and scheduled departure times. Switch to **Mumbai** and ask “Compare ways to get from Bandra to Churchgate”.
+
+Transit and traffic comparisons require Google Routes. Without a Google key, try a driving route using the OpenStreetMap fallback. If a fare is missing for any leg, the assistant leaves the total fare out.
+
+</details>
 
 ## Why India is a different problem
 
@@ -116,4 +125,3 @@ supabase/
 ## License
 
 MIT - see [LICENSE](LICENSE).
-# India-Transport-Assistant
