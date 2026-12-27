@@ -57,7 +57,7 @@ flowchart LR
 
 ## Getting started
 
-Requires Node 18+ and a [Supabase](https://supabase.com) project. Claude and Google keys are optional.
+Use Node.js 24.15.0 or later in the 24.x line (as in CI) and a [Supabase](https://supabase.com) project. Claude and Google keys are optional.
 
 ```bash
 npm install

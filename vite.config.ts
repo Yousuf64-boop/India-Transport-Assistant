@@ -1,10 +1,5 @@
 /// <reference types="vitest" />
 
-declare module '@vitejs/plugin-react' {
-  const react: (options?: unknown) => unknown;
-  export default react;
-}
-
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
